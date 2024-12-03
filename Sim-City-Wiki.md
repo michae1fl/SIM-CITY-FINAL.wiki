@@ -42,5 +42,9 @@ The simulation begins with the Main Program, which loads configuration data thro
  - **Enums**: Used for zone and residency type definitions.
 
 ## SYSTEM DIAGRAM
+
+### CELL CLASS
 ![CELL CLASS UML](https://github.com/user-attachments/assets/efb89c54-844e-410f-ac63-636f32b2c536)
+
+### MAP CLASS
 ![MAP CLASS UML](https://github.com/user-attachments/assets/88aa0923-9274-4aa4-bfd2-0d50702838d7)
