@@ -12,4 +12,4 @@ The main program orchestrates the overall simulation. It handles initialization,
 - Calls simulateGrowth() to update the map state.
 - Periodically invokes printState() for output.
 
-[back to Overview](Overview)
+[back to Home](Home)
